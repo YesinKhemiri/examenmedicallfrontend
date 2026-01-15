@@ -5,9 +5,7 @@
 
 import { useState } from "react";
 import { Link } from "react-router-dom";
-
-// URL de l'API backend
-const API_URL = "http://localhost:3000";
+import { API_URL } from "../config";
 
 function Login({ onLogin }) {
   // États du formulaire

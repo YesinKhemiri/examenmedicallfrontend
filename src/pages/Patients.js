@@ -4,9 +4,7 @@
  */
 
 import { useState, useEffect } from "react";
-
-// URL de l'API backend
-const API_URL = "http://localhost:3000";
+import { API_URL } from "../config";
 
 function Patients({ user }) {
   // États

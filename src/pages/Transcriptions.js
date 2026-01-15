@@ -5,9 +5,7 @@
 
 import { useState, useEffect } from "react";
 import { Link, useNavigate } from "react-router-dom";
-
-// URL de l'API backend
-const API_URL = "http://localhost:3000";
+import { API_URL } from "../config";
 
 function Transcriptions({ user }) {
   // États

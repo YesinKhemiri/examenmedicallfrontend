@@ -5,9 +5,7 @@
 
 import { useState, useEffect } from "react";
 import { useParams, useNavigate } from "react-router-dom";
-
-// URL de l'API backend
-const API_URL = "http://localhost:3000";
+import { API_URL } from "../config";
 
 function TranscriptionDetail({ user }) {
   // Récupérer l'ID depuis l'URL

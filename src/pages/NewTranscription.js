@@ -5,9 +5,7 @@
 
 import { useState, useEffect, useRef } from "react";
 import { useNavigate } from "react-router-dom";
-
-// URL de l'API backend
-const API_URL = "http://localhost:3000";
+import { API_URL } from "../config";
 
 function NewTranscription({ user }) {
   // États généraux
