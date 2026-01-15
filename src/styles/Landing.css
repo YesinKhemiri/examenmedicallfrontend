@@ -1,0 +1,171 @@
+/**
+ * Styles pour la page vitrine Landing.js
+ */
+
+/* Container global */
+.landing {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.landing-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Hero Section */
+.landing-hero {
+  background: linear-gradient(135deg, #4a90d9 0%, #357abd 100%);
+  color: white;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.landing-hero h1 {
+  font-size: 48px;
+  margin-bottom: 15px;
+}
+
+.landing-subtitle {
+  font-size: 24px;
+  opacity: 0.9;
+  margin-bottom: 20px;
+}
+
+.landing-description {
+  font-size: 18px;
+  opacity: 0.85;
+  max-width: 600px;
+  margin: 0 auto 30px;
+  line-height: 1.6;
+}
+
+.landing-buttons {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.btn-large {
+  padding: 15px 30px;
+  font-size: 18px;
+}
+
+.btn-outline {
+  background: transparent;
+  border: 2px solid white;
+  color: white;
+}
+
+.btn-outline:hover {
+  background: white;
+  color: #4a90d9;
+}
+
+/* Features Section */
+.landing-features {
+  padding: 60px 20px;
+  background: white;
+}
+
+.landing-features h2 {
+  text-align: center;
+  font-size: 32px;
+  margin-bottom: 40px;
+  color: #333;
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+}
+
+.feature-card {
+  text-align: center;
+  padding: 30px;
+  border-radius: 10px;
+  background: #f8f9fa;
+}
+
+.feature-icon {
+  font-size: 48px;
+  margin-bottom: 15px;
+}
+
+.feature-card h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+  color: #4a90d9;
+}
+
+.feature-card p {
+  color: #666;
+  line-height: 1.6;
+}
+
+/* Benefits Section */
+.landing-benefits {
+  padding: 60px 20px;
+  background: #f5f5f5;
+}
+
+.landing-benefits h2 {
+  text-align: center;
+  font-size: 32px;
+  margin-bottom: 30px;
+  color: #333;
+}
+
+.benefits-list {
+  list-style: none;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.benefits-list li {
+  padding: 12px 0;
+  font-size: 18px;
+  color: #444;
+  border-bottom: 1px solid #ddd;
+}
+
+.benefits-list li:last-child {
+  border-bottom: none;
+}
+
+/* Footer */
+.landing-footer {
+  background: #333;
+  color: white;
+  padding: 20px;
+  text-align: center;
+  margin-top: auto;
+}
+
+.landing-footer p {
+  opacity: 0.8;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .landing-hero h1 {
+    font-size: 32px;
+  }
+
+  .landing-subtitle {
+    font-size: 18px;
+  }
+
+  .landing-description {
+    font-size: 16px;
+  }
+
+  .btn-large {
+    padding: 12px 24px;
+    font-size: 16px;
+  }
+}
